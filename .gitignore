@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.agent_token_tracker/
+*.db
+*.db-*
+*.sqlite*
+*.csv
+*.log
+*.jsonl

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-token-ledger"
+version = "0.2.0"
+description = "Local-first, zero-dependency daily token & subscription ROI tracker for all mainstream AI coding agents."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+token-ledger = "tracker:main"
+
+[tool.setuptools]
+py-modules = ["tracker"]
+packages = ["token_ledger"]
